@@ -1,0 +1,5 @@
+console.log("Hello world")
+console.log("Welcome to MODCOM")
+console.log("We offer a wide variety of tech career opportunities")
+console.log("They are below ")
+console.log("Thank you for visiting goodbye")
