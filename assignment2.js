@@ -24,7 +24,7 @@ else {
 
 // example 2 
 
-let distance =-6
+let distance =356
 
 if ( distance >0 && distance <=100) {
     console.log("Pay 5 USD")
