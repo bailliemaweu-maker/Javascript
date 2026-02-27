@@ -1,6 +1,7 @@
 // if else if else statements 
 // works for multiple conditions 
 let age = 7
+
 if (age <14 ) {
     console.log("Too young to watch a movie");
 } 
